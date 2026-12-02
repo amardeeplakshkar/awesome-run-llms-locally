@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
@@ -32,8 +32,10 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Easy local LLM runner with a built in chat interface |
 | [Project Maya](https://github.com/mw00/project-maya) | Runs very large MoE models on your own NVIDIA or AMD GPUs with browser chat and compatible APIs, free and open source |
 | [AI:GO](https://go.backend.ai/) | Runs LLMs locally on your own PC in a desktop app and headless server with an OpenAI-compatible API - free, Apache 2.0, no account needed |
+| [Strata](https://github.com/Niko1221/Strata) | Free open-source local inference engine that spreads large models across GPU, RAM and SSD and serves local OpenAI and Anthropic compatible APIs |
 
 ## Serve and Chat
+
 
 | Tool | What it does |
 | --- | --- |
@@ -56,8 +58,10 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Bonsai](https://github.com/PrismML-Eng/Bonsai-demo) | Compact local models for running coding agents on your own machine |
 | [Magnitude](https://github.com/magnitudedev/magnitude) | Local inference engine that runs larger models using your SSD |
 | [Songe](https://github.com/sous-labs/songe) | Local training engine that fine-tunes a LoRA adapter for your local model while your agent is idle, free and open source |
+| [AutoSE](https://autose.dev/) | Local coding agent harness that finds Ollama, LM Studio, vLLM or llama.cpp on your machine and checks its own code changes |
 
 ## Contributing
+
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. The short version:
 
