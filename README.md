@@ -11,13 +11,13 @@
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 23 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 25 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
-- Run Models Locally - 9 tools to run models on your own computer
+- Run Models Locally - 10 tools to run models on your own computer
 - Serve and Chat - 7 tools to serve models and chat with them
-- Local Coding and Helpers - 7 tools for coding and picking the right model
+- Local Coding and Helpers - 8 tools for coding and picking the right model
 
 ## Run Models Locally
 
