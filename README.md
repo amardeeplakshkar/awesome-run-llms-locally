@@ -5,17 +5,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 25 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 29 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
-- Run Models Locally - 10 tools to run models on your own computer
+- Run Models Locally - 14 tools to run models on your own computer
 - Serve and Chat - 7 tools to serve models and chat with them
 - Local Coding and Helpers - 8 tools for coding and picking the right model
 
@@ -33,6 +33,10 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Project Maya](https://github.com/mw00/project-maya) | Runs very large MoE models on your own NVIDIA or AMD GPUs with browser chat and compatible APIs, free and open source |
 | [AI:GO](https://go.backend.ai/) | Runs LLMs locally on your own PC in a desktop app and headless server with an OpenAI-compatible API - free, Apache 2.0, no account needed |
 | [Strata](https://github.com/Niko1221/Strata) | Free open-source local inference engine that spreads large models across GPU, RAM and SSD and serves local OpenAI and Anthropic compatible APIs |
+| [llamafile](https://github.com/mozilla-ai/llamafile) | Run LLMs from a single cross-platform file with no installation |
+| [ExLlamaV3](https://github.com/turboderp-org/exllamav3) | Fast quantization and inference library for LLMs on consumer GPUs |
+| [Unsloth](https://github.com/unslothai/unsloth) | Local interface to run and train LLMs on your own hardware |
+| [Splash](https://github.com/incoai/splash) | Local inference engine for Apple silicon Macs with M3 or newer |
 
 ## Serve and Chat
 
