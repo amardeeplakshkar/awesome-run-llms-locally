@@ -5,18 +5,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 29 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 30 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
 - Run Models Locally - 14 tools to run models on your own computer
-- Serve and Chat - 7 tools to serve models and chat with them
+- Serve and Chat - 8 tools to serve models and chat with them
 - Local Coding and Helpers - 8 tools for coding and picking the right model
 
 ## Run Models Locally
@@ -50,6 +50,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [TextGen](https://github.com/oobabooga/textgen) | Web interface for running and experimenting with local LLMs |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop AI client for local and remote models in one app |
 | [Lemonade](https://github.com/lemonade-sdk/lemonade) | Local LLM server with GPU and NPU acceleration |
+| [oMLX](https://github.com/jundot/omlx) | Local LLM inference server for Apple Silicon Macs with continuous batching, tiered RAM and SSD KV cache and a menu bar app |
 
 ## Local Coding and Helpers
 
