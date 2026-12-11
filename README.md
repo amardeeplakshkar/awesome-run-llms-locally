@@ -5,19 +5,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 30 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 32 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
 - Run Models Locally - 14 tools to run models on your own computer
-- Serve and Chat - 8 tools to serve models and chat with them
-- Local Coding and Helpers - 8 tools for coding and picking the right model
+- Serve and Chat - 9 tools to serve models and chat with them
+- Local Coding and Helpers - 9 tools for coding and picking the right model
 
 ## Run Models Locally
 
@@ -51,6 +51,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop AI client for local and remote models in one app |
 | [Lemonade](https://github.com/lemonade-sdk/lemonade) | Local LLM server with GPU and NPU acceleration |
 | [oMLX](https://github.com/jundot/omlx) | Local LLM inference server for Apple Silicon Macs with continuous batching, tiered RAM and SSD KV cache and a menu bar app |
+| [LocalMind](https://github.com/abdulmominsakib/localmind) | Open-source mobile chat app that runs GGUF and LiteRT models fully offline on your phone or connects to Ollama and LM Studio |
 
 ## Local Coding and Helpers
 
@@ -64,6 +65,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Magnitude](https://github.com/magnitudedev/magnitude) | Local inference engine that runs larger models using your SSD |
 | [Songe](https://github.com/sous-labs/songe) | Local training engine that fine-tunes a LoRA adapter for your local model while your agent is idle, free and open source |
 | [AutoSE](https://autose.dev/) | Local coding agent harness that finds Ollama, LM Studio, vLLM or llama.cpp on your machine and checks its own code changes |
+| [Local AI Harness](https://github.com/aic0d3r/local-ai-harness) | Installs the fastest local LLM engine for your GPU and tunes your coding agent for it |
 
 ## Contributing
 
