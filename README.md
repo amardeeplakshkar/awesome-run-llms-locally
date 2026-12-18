@@ -5,17 +5,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-42-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-43-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 42 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 43 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
-- Run Models Locally - 20 tools to run models on your own computer
+- Run Models Locally - 21 tools to run models on your own computer
 - Serve and Chat - 13 tools to serve models and chat with them
 - Local Coding and Helpers - 9 tools for coding and picking the right model
 
@@ -43,6 +43,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [FLYX](https://github.com/enwove/flyx) | Free open-source zero-dependency local LLM engine in a single binary with speculative decoding, up to 1M context and a built-in web dashboard |
 | [Genie](https://github.com/gpustack/genie) | Free open-source local LLM engine for Apple Silicon with a shared prefix cache that speeds up parallel coding-agent work |
 | [inferzero](https://github.com/rizagp/inferzero) | Free open-source local LLM engine for Intel Arc iGPUs that runs GGUF models with an OpenAI-compatible API and web UI |
+| [Seppia](https://github.com/sfumato-ai/seppia) | Free single-binary C++ and CUDA engine that serves Qwen4-35B-A3B and Inkling-2-Mini with 1M context on one 24GB GPU, with OpenAI and Anthropic compatible APIs and a built-in chat UI |
 
 ## Serve and Chat
 
