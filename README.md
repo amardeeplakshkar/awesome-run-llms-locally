@@ -44,7 +44,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Genie](https://github.com/gpustack/genie) | Free open-source local LLM engine for Apple Silicon with a shared prefix cache that speeds up parallel coding-agent work |
 | [inferzero](https://github.com/rizagp/inferzero) | Free open-source local LLM engine for Intel Arc iGPUs that runs GGUF models with an OpenAI-compatible API and web UI |
 | [Seppia](https://github.com/sfumato-ai/seppia) | Free single-binary C++ and CUDA engine that serves Qwen4-35B-A3B and Inkling-2-Mini with 1M context on one 24GB GPU, with OpenAI and Anthropic compatible APIs and a built-in chat UI 
- [DankAttn](https://github.com/Dankpaws/DankAttn) | Free open-source Metal 4 inference engine for Apple Silicon that runs Qwen4-35B-A3B and Hy4-flash with an OpenAI-compatible API and measured quantization quality |
+| [DankAttn](https://github.com/Dankpaws/DankAttn) | Free open-source Metal 4 inference engine for Apple Silicon that runs Qwen4-35B-A3B and Hy4-flash with an OpenAI-compatible API and measured quantization quality |
 
 ## Serve and Chat
 
