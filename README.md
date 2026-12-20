@@ -6,7 +6,7 @@ A curated list of 45 local LLM tools to run LLMs locally - Ollama, llama.cpp, LM
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 44 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 45 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
