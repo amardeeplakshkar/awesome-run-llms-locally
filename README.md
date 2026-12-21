@@ -51,6 +51,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | --- | --- |
 | [vLLM](https://github.com/vllm-project/vllm) | High throughput serving engine for running LLMs on GPUs |
 | [SGLang](https://github.com/sgl-project/sglang) | Fast serving framework for large language and multimodal models |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | SGLang add-on for DFlash2 state replay on local NVIDIA GPUs |
 | [Open WebUI](https://github.com/open-webui/open-webui) | Self hosted web interface for chatting with local models |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | Local AI app to chat with your documents using local models |
 | [TextGen](https://github.com/oobabooga/textgen) | Web interface for running and experimenting with local LLMs |
