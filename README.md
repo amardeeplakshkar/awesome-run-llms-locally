@@ -1,16 +1,16 @@
 # Awesome Run LLMs Locally - Local LLM Tools to Run LLMs on Your Own Hardware
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-60-blue.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-62-blue.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally)
 
-A curated list of 60 local LLM tools to run LLMs locally - Ollama, llama.cpp, LM Studio, vLLM and more tools to run AI models privately on your own hardware. Every entry is verified before listing.
+A curated list of 62 local LLM tools to run LLMs locally - Ollama, llama.cpp, LM Studio, vLLM and more tools to run AI models privately on your own hardware. Every entry is verified before listing.
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 60 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 62 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
-- [Run Models Locally](#run-models-locally) - 35 tools to run models on your own computer
+- [Run Models Locally](#run-models-locally) - 37 tools to run models on your own computer
 - [Serve and Chat](#serve-and-chat) - 16 tools to serve models and chat with them
 - [Local Coding and Helpers](#local-coding-and-helpers) - 9 tools for coding and picking the right model
 - [Related Lists](#related-lists)
@@ -56,6 +56,8 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [oxil](https://github.com/zach0028/oxil) | Free open-source Apache-2.0 Rust and Metal 4 engine for Apple Silicon that runs GGUF, MLX and FITQ models with an OpenAI-compatible API |
 | [Oktin](https://github.com/oktin-labs/oktin) | Free open-source Apache-2.0 pure-Rust headless inference engine in a 1.55 MB binary that runs SafeTensors models with no conversion and serves an OpenAI and Anthropic compatible API |
 | [tqllm](https://github.com/turbo-tan/tqllm) | Free open-source Apache-2.0 C++ inference engine for NVIDIA, Apple Silicon and AMD that runs Qwen4, DeepSeek V4.1 Flash and other large open models on your own GPUs with an OpenAI-compatible server |
+| [konyok](https://github.com/oy-ai/konyok) | Free open-source Apache-2.0 Rust inference engine for Apple Silicon Macs that runs GGUF models with an OpenAI-compatible server, continuous batching and speculative decoding |
+| [Hako](https://github.com/varien199x/hako) | Free open-source MIT pure-Rust on-device LLM inference engine with a cross-platform TUI and a 3.17 MB Android app, no llama.cpp |
 
 ## Serve and Chat
 
