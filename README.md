@@ -1,17 +1,17 @@
 # Awesome Run LLMs Locally - Local LLM Tools to Run LLMs on Your Own Hardware
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-63-blue.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-64-blue.svg)](https://github.com/amardeeplakshkar/awesome-run-llms-locally)
 
-A curated list of 63 local LLM tools to run LLMs locally - Ollama, llama.cpp, LM Studio, vLLM and more tools to run AI models privately on your own hardware. Every entry is verified before listing.
+A curated list of 64 local LLM tools to run LLMs locally - Ollama, llama.cpp, LM Studio, vLLM and more tools to run AI models privately on your own hardware. Every entry is verified before listing.
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 63 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 64 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
 - [Run Models Locally](#run-models-locally) - 38 tools to run models on your own computer
-- [Serve and Chat](#serve-and-chat) - 16 tools to serve models and chat with them
+- [Serve and Chat](#serve-and-chat) - 17 tools to serve models and chat with them
 - [Local Coding and Helpers](#local-coding-and-helpers) - 9 tools for coding and picking the right model
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -80,6 +80,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop chat with documents and project agents using a local model endpoint |
 | [InferBridge](https://github.com/Quazmoz/InferBridge) | Free open-source local AI workstation and inference server on OpenVINO GenAI, with chat, vision and an OpenAI-compatible API for Intel CPU, GPU and NPU |
 | [QVAC Grid](https://github.com/tetherto/qvac-grid) | Free open-source Apache-2.0 inference engine that serves LLMs on NVIDIA H100, B300 and RTX 5090 servers with an OpenAI-compatible API |
+| [OllamaDesktop](https://github.com/fiendpelicanmarch/OllamaDesktop) | Free MIT Windows desktop app for Ollama with local LLM chat, one-click model downloads, conversation history and a portable build, no account or telemetry |
 
 ## Local Coding and Helpers
 
