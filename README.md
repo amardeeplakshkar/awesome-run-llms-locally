@@ -90,6 +90,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Aider](https://github.com/Aider-AI/aider) | AI pair programming in your terminal with local model support |
 | [Cline](https://github.com/cline/cline) | AI coding agent in VS Code that can run with local models |
 | [llmfit](https://github.com/AlexsJones/llmfit) | Find which local models fit and run well on your hardware |
+| [RunOnMine](https://runonmine.com/) | Shortlist local LLMs by task and a manually selected GPU or Mac memory budget |
 | [Bonsai](https://github.com/PrismML-Eng/Bonsai-demo) | Compact local models for running coding agents on your own machine |
 | [Magnitude](https://github.com/magnitudedev/magnitude) | Local inference engine that runs larger models using your SSD |
 | [Songe](https://github.com/sous-labs/songe) | Local training engine that fine-tunes a LoRA adapter for your local model while your agent is idle, free and open source |
